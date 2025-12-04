@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feridin Dukani</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Feridin Dukani</h1>
+
+        <input type="text" id="searchInput" placeholder="Axtar">
+
+        <select id="sortSelect">
+            <option value="default">Secim</option>
+            <option value="asc">Ucuzdan bahaya</option>
+            <option value="desc">Bahadan ucuza</option>
+        </select>
+
+        <div class="icons">
+            <div class="icon basket-icon" onclick="window.location.href='basket.html'">
+                <i class="fa-solid fa-store"></i>
+                <span id="basketCount">0</span>
+            </div>
+            <div class="icon wish-icon" onclick="window.location.href='like.html'">
+
+                <i class="fa-solid fa-heart"></i>
+                <span id="wishCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <div id="productList" class="product-container"></div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
